@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi 👋 I’m Alok Kumar Kushwaha (@net2coder)  <br>BCA student | <br>Full-Stack Web Developer  <br>I build clean, scalable web apps with modern UI & solid backend.
+Hi 👋 I’m Alok Kumar Kushwaha (@net2coder)  <br>BCA final year student | <br>Full-Stack Web Developer  <br>I build clean, scalable web apps with modern UI & solid backend.
 
 
 ## 🌐 Socials:
